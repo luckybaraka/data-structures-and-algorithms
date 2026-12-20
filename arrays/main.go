@@ -18,6 +18,9 @@ func main() {
 	mini := numbers[0]
 	maxi := numbers[0]
 
+	//We could also use range here by saying that:
+	// if _, num := range(numbers) { } then compare it bare. 
+
 	for i := 1; i < len(numbers); i++ {
 		if numbers[i] < mini {
 			mini = numbers[i]

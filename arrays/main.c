@@ -30,6 +30,7 @@ int main() {
 
 	printf("Minimum element is: %d\n", min);
 	printf("Maximum element is: %d\n", max);
+	printf("My name is Kellyblanch");
 
 
 	return 0;

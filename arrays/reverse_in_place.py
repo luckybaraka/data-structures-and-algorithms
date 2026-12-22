@@ -13,3 +13,7 @@ def reverse_in_place(arr: list[int]):
         right = right - 1
         #we can do left+=1 and rigth-=1
 
+
+#We could also do this at the while stage:
+# arr[left], arr[right] = arr[right], arr[left]
+#Then we return the modified arr

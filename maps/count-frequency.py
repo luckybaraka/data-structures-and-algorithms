@@ -17,4 +17,11 @@ def count_frequency(arr: list[str]) -> dict:
 count_frequency(["apple", "Mango", "mango", "mango", "apple", "orange"])
 
 
+#we could also use collections
+
+from collections import Counter
+arr = ["apple", "banana", "mango", "orange", "apple", "mango"]
+print(Counter(arr))
+
+
 
